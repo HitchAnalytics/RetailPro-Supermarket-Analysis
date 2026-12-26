@@ -36,7 +36,8 @@ The objective is to understand how different products and regions contribute to 
 
 **PROJECT DELIVERABLES**
 1. Excel analysis workbook
-2. Business Insights and Recommendations
+2. Sales performance analysis
+3. Business Insights and Recommendations
 
 **Author**
 Hitch|DATA ANALYST
