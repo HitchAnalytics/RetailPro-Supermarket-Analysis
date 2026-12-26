@@ -12,8 +12,7 @@ The objective is to understand how different products and regions contribute to 
 **TOOLS USED**
 1. Microsoft Excel
 2. Pivot Tables
-3. Excel Charts
-4. Data Analysis
+3. Data Analysis
 
 **KEY FINDINGS**
 1. Rice emerged as the highest-performing product by revenue.
